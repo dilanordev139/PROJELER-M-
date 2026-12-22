@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anadolu Sürücü Kursu | T.C. MEB Onaylı Eğitim Kurumu</title>
+  <meta name="description" content="T.C. Milli Eğitim Bakanlığı onaylı sürücü kursu. B, A1, A2, C, CE ve D sınıfı ehliyet eğitimleri, MEB direksiyon sınav parkuru eğitimi ve e-sınav hazırlık." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span>T.C. MEB Özel Anadolu Motorlu Taşıt Sürücüleri Kursu · Kurum Kodu: 3409182</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+902125550199">0 (212) 555 01 99</a>
+        <span class="sep">|</span>
+        <span>Pazartesi – Cumartesi: 08:30 – 19:30</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="9.5"/>
+            <circle cx="12" cy="12" r="2.2"/>
+            <path d="M12 2.5v7.3M3.2 15l6.8-2.3M20.8 15L14 12.7"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ANADOLU</span>
+          <span class="brand-sub">SÜRÜCÜ KURSU</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Ana Menü">
+        <a href="#siniflar">Ehliyet Sınıfları</a>
+        <a href="#parkur">Sınav Parkuru</a>
+        <a href="#hesaplayici">Süreç Planlayıcı</a>
+        <a href="#filo">Araç Filosu</a>
+        <a href="#esinav">E-Sınav</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="iletisim.html" class="btn btn-primary btn-sm">Ön Kayıt</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Split Hero -->
+    <section class="hero" id="hero">
+      <div class="road-lanes" aria-hidden="true">
+        <div class="lane-dash"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-subline gsap-hero">2026 / 01 Dönem Kayıtları · Son Başvuru 10 Ocak</p>
+          <h1 class="hero-title split-text">
+            Trafikte Özgüven,<br />
+            <span class="hero-highlight">Tek Seferde</span> Ehliyet.
+          </h1>
+          <p class="hero-desc gsap-hero">
+            2024–2026 model çift pedallı eğitim araçlarımız, resmi MEB sınav parkuru provalarımız ve birebir direksiyon derslerimizle sizi gerçek trafiğe hazırlıyoruz.
+          </p>
+          <div class="hero-ctas gsap-hero">
+            <a href="iletisim.html" class="btn btn-primary btn-lg magnet">Ücretsiz Ön Kayıt Oluştur</a>
+            <a href="#parkur" class="btn btn-glass btn-lg magnet">Sınav Parkurunu İncele</a>
+          </div>
+
+          <div class="hero-metrics gsap-hero">
+            <div class="metric">
+              <strong class="countup" data-target="96" data-suffix="%">0%</strong>
+              <span>İlk Sınavda Geçme</span>
+            </div>
+            <div class="metric">
+              <strong class="countup" data-target="14500" data-suffix="+">0+</strong>
+              <span>Ehliyet Alan Öğrenci</span>
+            </div>
+            <div class="metric">
+              <strong class="countup" data-target="18" data-suffix=" Yıl">0 Yıl</strong>
+              <span>Eğitim Tecrübesi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real Photo + Turkish Driver's License Showcase -->
+        <div class="hero-showcase gsap-hero-card">
+          <div class="hero-photo-frame">
+            <img src="assets/filo-otomobil.jpg" alt="Dubalı sınav parkurunda eğitim aracı" class="hero-photo" />
+            <div class="hero-photo-caption">
+              <div>
+                <strong>Resmi Sınav Güzergahı & Parkur Eğitimi</strong>
+                <span>Çift pedallı, geri görüş kameralı 2024–2026 model araçlar</span>
+              </div>
+              <a href="iletisim.html" class="caption-link">Randevu Al →</a>
+            </div>
+          </div>
+
+          <div class="hero-quick-strip">
+            <div>
+              <span>Teorik Eğitim</span>
+              <strong>34 Saat</strong>
+            </div>
+            <div>
+              <span>Direksiyon + Simülatör</span>
+              <strong>14 + 2 Saat</strong>
+            </div>
+            <div>
+              <span>Eğitmen Tercihi</span>
+              <strong>Kadın / Erkek</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- License Classes Section -->
+    <section class="section" id="siniflar">
+      <div class="container">
+        <div class="section-header-row gsap-reveal">
+          <div>
+            <h2>Ehliyet Sınıfları ve Eğitim Kapsamı</h2>
+            <p>Almak istediğiniz sürücü belgesi sınıfına göre yaş sınırı, ders saatleri ve geçerlilik sürelerini inceleyin.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Ehliyet Sınıfı Filtresi">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tümü</button>
+            <button class="filter-btn" data-filter="otomobil" role="tab" aria-selected="false">Otomobil (B)</button>
+            <button class="filter-btn" data-filter="motosiklet" role="tab" aria-selected="false">Motosiklet (A1 / A2)</button>
+            <button class="filter-btn" data-filter="ticari" role="tab" aria-selected="false">Ağır Vasıta (C / CE / D)</button>
+          </div>
+        </div>
+
+        <div class="classes-grid" id="classesGrid">
+          <article class="class-card spotlight-card featured" data-category="otomobil">
+            <div class="class-top">
+              <span class="class-code">B</span>
+              <div>
+                <h3>B Sınıfı (Otomatik)</h3>
+                <span class="class-sub">Otomobil & Kamyonet</span>
+              </div>
+            </div>
+            <p class="class-desc">Şehir içi trafikte vites geçişi stresi olmadan kolay öğrenim. Yalnızca otomatik vitesli araçlar için geçerlidir.</p>
+            <ul class="class-specs">
+              <li><span>Yaş Sınırı</span><strong>18 Yaş</strong></li>
+              <li><span>Direksiyon Eğitimi</span><strong>14 Saat + 2 Saat Simülatör</strong></li>
+              <li><span>Teorik Eğitim</span><strong>34 Saat</strong></li>
+              <li><span>Geçerlilik Süresi</span><strong>10 Yıl</strong></li>
+            </ul>
+            <a href="iletisim.html?sinif=B%20(Otomobil%20-%20Otomatik)" class="btn btn-primary btn-block">Bilgi & Kayıt Al</a>
+          </article>
+
+          <article class="class-card spotlight-card" data-category="otomobil">
+            <div class="class-top">
+              <span class="class-code">B</span>
+              <div>
+                <h3>B Sınıfı (Manuel)</h3>
+                <span class="class-sub">Otomobil & Kamyonet</span>
+              </div>
+            </div>
+            <p class="class-desc">Hem manuel hem de otomatik vitesli tüm binek araçları kullanma yetkisi sağlar. Detaylı kavrama ve park eğitimi içerir.</p>
+            <ul class="class-specs">
+              <li><span>Yaş Sınırı</span><strong>18 Yaş</strong></li>
+              <li><span>Direksiyon Eğitimi</span><strong>14 Saat + 2 Saat Simülatör</strong></li>
+              <li><span>Teorik Eğitim</span><strong>34 Saat</strong></li>
+              <li><span>Geçerlilik Süresi</span><strong>10 Yıl</strong></li>
+            </ul>
+            <a href="iletisim.html?sinif=B%20(Otomobil%20-%20Manuel)" class="btn btn-outline-dark btn-block">Bilgi & Kayıt Al</a>
+          </article>
+
+          <article class="class-card spotlight-card" data-category="motosiklet">
+            <div class="class-top">
+              <span class="class-code">A2</span>
+              <div>
+                <h3>A2 Sınıfı (Motosiklet)</h3>
+                <span class="class-sub">35 kW Güce Kadar</span>
+              </div>
+            </div>
+            <p class="class-desc">Orta ve yüksek hacimli motosikletler için. Kask içi interkom destekli kapalı pist ve akan trafik eğitimi sunulur.</p>
+            <ul class="class-specs">
+              <li><span>Yaş Sınırı</span><strong>18 Yaş</strong></li>
+              <li><span>Direksiyon Eğitimi</span><strong>12 Saat (Pist + Trafik)</strong></li>
+              <li><span>Güvenlik Ekipmanı</span><strong>Kurum Tarafından Sağlanır</strong></li>
+              <li><span>Geçerlilik Süresi</span><strong>10 Yıl</strong></li>
+            </ul>
+            <a href="iletisim.html?sinif=A2%20(Motosiklet)" class="btn btn-outline-dark btn-block">Bilgi & Kayıt Al</a>
+          </article>
+
+          <article class="class-card spotlight-card" data-category="motosiklet">
+            <div class="class-top">
+              <span class="class-code">A1</span>
+              <div>
+                <h3>A1 Sınıfı (125cc)</h3>
+                <span class="class-sub">11 kW Güce Kadar</span>
+              </div>
+            </div>
+            <p class="class-desc">16 yaşından itibaren alınabilen, şehir içi scooter ve 125cc motosiklet kullanımı için standart başlangıç sınıfıdır.</p>
+            <ul class="class-specs">
+              <li><span>Yaş Sınırı</span><strong>16 Yaş</strong></li>
+              <li><span>Direksiyon Eğitimi</span><strong>12 Saat (Pist + Trafik)</strong></li>
+              <li><span>Güvenlik Ekipmanı</span><strong>Kurum Tarafından Sağlanır</strong></li>
+              <li><span>Geçerlilik Süresi</span><strong>10 Yıl</strong></li>
+            </ul>
+            <a href="iletisim.html?sinif=A1%20(Motosiklet%20125cc)" class="btn btn-outline-dark btn-block">Bilgi & Kayıt Al</a>
+          </article>
+
+          <article class="class-card spotlight-card" data-category="ticari">
+            <div class="class-top">
+              <span class="class-code">CE</span>
+              <div>
+                <h3>C & CE Sınıfı</h3>
+                <span class="class-sub">Kamyon, Çekici & Tır</span>
+              </div>
+            </div>
+            <p class="class-desc">Lojistik sektöründe çalışan profesyonel sürücüler için B sınıfı üzerine fark eğitimi ile hızlı sınıf yükseltme.</p>
+            <ul class="class-specs">
+              <li><span>Yaş Sınırı</span><strong>21 Yaş (Ön Şart: B)</strong></li>
+              <li><span>Direksiyon Eğitimi</span><strong>20 Saat (C) / 10 Saat (CE)</strong></li>
+              <li><span>Teorik Sınav</span><strong>Muaf (Sadece Direksiyon)</strong></li>
+              <li><span>Geçerlilik Süresi</span><strong>5 Yıl</strong></li>
+            </ul>
+            <a href="iletisim.html?sinif=C%20%2F%20CE%20(Kamyon%20%2F%20T%C4%B1r)" class="btn btn-outline-dark btn-block">Bilgi & Kayıt Al</a>
+          </article>
+
+          <article class="class-card spotlight-card" data-category="ticari">
+            <div class="class-top">
+              <span class="class-code">D</span>
+              <div>
+                <h3>D Sınıfı (Otobüs)</h3>
+                <span class="class-sub">Yolcu Taşımacılığı</span>
+              </div>
+            </div>
+            <p class="class-desc">Şehir içi ve şehirler arası yolcu taşımacılığı için zorunlu olan D sınıfı sürücü belgesi eğitim programı.</p>
+            <ul class="class-specs">
+              <li><span>Yaş Sınırı</span><strong>24 Yaş (Ön Şart: B)</strong></li>
+              <li><span>Direksiyon Eğitimi</span><strong>14 Saat Özel Parkur</strong></li>
+              <li><span>Teorik Sınav</span><strong>Muaf (Sadece Direksiyon)</strong></li>
+              <li><span>Geçerlilik Süresi</span><strong>5 Yıl</strong></li>
+            </ul>
+            <a href="iletisim.html?sinif=D%20(Otob%C3%BCs)" class="btn btn-outline-dark btn-block">Bilgi & Kayıt Al</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Animated MEB Driving Exam Track (Direksiyon Sınav Parkuru) -->
+    <section class="section section-alt" id="parkur">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <h2>5 Aşamalı Direksiyon Sınav Parkuru</h2>
+          <p>Direksiyon sınavında karşılaşacağınız tüm manevraları resmi dubalı parkurda, ayna ayarlarıyla birebir öğretiyoruz. Aşamaları seçerek manevra animasyonunu inceleyin.</p>
+        </div>
+
+        <div class="parkur-box">
+          <div class="parkur-tabs" role="tablist" aria-label="Sınav Parkuru Aşamaları">
+            <button class="parkur-tab active" data-stage="paralel" role="tab" aria-selected="true">1. Paralel Park</button>
+            <button class="parkur-tab" data-stage="lpark" role="tab" aria-selected="false">2. L Park</button>
+            <button class="parkur-tab" data-stage="geri25" role="tab" aria-selected="false">3. 25m Geri Sürüş</button>
+            <button class="parkur-tab" data-stage="yokus" role="tab" aria-selected="false">4. Yokuş Kalkış</button>
+            <button class="parkur-tab" data-stage="anifren" role="tab" aria-selected="false">5. Ani Fren</button>
+          </div>
+
+          <div class="parkur-content">
+            <div class="parkur-diagram" id="parkurDiagram" aria-label="Sınav Parkuru Şeması"></div>
+            <div class="parkur-details">
+              <h3 id="parkurTitle">4 Duba Arası Paralel Park</h3>
+              <p id="parkurDesc"></p>
+              <ul class="parkur-tips" id="parkurTips"></ul>
+              <div class="parkur-actions">
+                <button class="btn btn-outline-dark" id="replayParkurBtn" type="button">Manevrayı Tekrar Oynat</button>
+                <a href="iletisim.html" class="btn btn-primary">Parkur Pratiği İçin Randevu Al</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive License & Timeline Planner -->
+    <section class="section" id="hesaplayici">
+      <div class="container">
+        <div class="planner-grid">
+          <div class="planner-controls gsap-reveal">
+            <h2>Size Uygun Ehliyet ve Süreç Planlayıcı</h2>
+            <p>Yaşınızı ve hedefinizi seçin; alabileceğiniz ehliyet sınıfını, zorunlu ders saatlerini ve tahmini ehliyet teslim sürenizi hemen görün.</p>
+
+            <div class="planner-field">
+              <label for="calcAge">Yaş Grubunuz</label>
+              <select id="calcAge">
+                <option value="16">16 – 17 Yaş</option>
+                <option value="18" selected>18 – 20 Yaş</option>
+                <option value="21">21 – 23 Yaş</option>
+                <option value="24">24 Yaş ve Üzeri</option>
+              </select>
+            </div>
+
+            <div class="planner-field">
+              <label for="calcGoal">Kullanmak İstediğiniz Araç</label>
+              <select id="calcGoal">
+                <option value="oto_auto">Otomobil (Otomatik Vites)</option>
+                <option value="oto_manuel">Otomobil (Manuel Vites)</option>
+                <option value="moto">Motosiklet</option>
+                <option value="ticari">Kamyon / Tır / Otobüs</option>
+              </select>
+            </div>
+
+            <div class="planner-field">
+              <label for="calcSchedule">Tercih Ettiğiniz Ders Zamanı</label>
+              <select id="calcSchedule">
+                <option value="Hafta İçi Gündüz">Hafta İçi Gündüz (09:00 – 17:00)</option>
+                <option value="Hafta İçi Akşam">Hafta İçi Akşam (17:30 – 20:00)</option>
+                <option value="Hafta Sonu">Hafta Sonu Yoğun Program</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="planner-result-card gsap-reveal" id="plannerResult">
+            <div class="planner-result-header">
+              <span>Önerilen Program</span>
+              <strong id="planClassTitle">B Sınıfı (Otomatik Vites)</strong>
+            </div>
+            <div class="planner-rows">
+              <div class="planner-row">
+                <span>Teorik Eğitim</span>
+                <strong id="planTheory">34 Saat (E-Sınav Dahil)</strong>
+              </div>
+              <div class="planner-row">
+                <span>Direksiyon & Simülatör</span>
+                <strong id="planPractice">14 Saat Araç + 2 Saat Simülatör</strong>
+              </div>
+              <div class="planner-row">
+                <span>Ortalama Tamamlanma</span>
+                <strong id="planDuration">6 – 8 Hafta</strong>
+              </div>
+              <div class="planner-row">
+                <span>Ders Programı</span>
+                <strong id="planScheduleText">Hafta İçi Gündüz (09:00 – 17:00)</strong>
+              </div>
+            </div>
+            <p class="planner-note" id="planNote">18 yaşını dolduran tüm adaylar B sınıfı otomobil ehliyetine başvurabilir.</p>
+            <a href="iletisim.html?sinif=B%20(Otomobil%20-%20Otomatik)" id="planApplyBtn" class="btn btn-primary btn-block">Bu Program İçin Ön Kayıt Oluştur</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet & Simulator Section -->
+    <section class="section section-alt" id="filo">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <h2>Eğitim Araçlarımız ve Sürüş Simülatörü</h2>
+          <p>Sınav günü kullanacağınız araçla aynı modelde eğitim alarak sürüş stresini sıfıra indirin.</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-main gsap-reveal">
+            <img src="assets/filo-otomobil.jpg" alt="Dubalı parkurda eğitim aracı" class="bento-photo" />
+            <div class="bento-content">
+              <h3>2024–2026 Model Çift Pedallı Eğitim Araçları</h3>
+              <p>Tüm otomobillerimizde eğitmen tarafında ikincil fren ve debriyaj sistemi, geri görüş kamerası ve park sensörü standarttır.</p>
+              <ul class="bento-list">
+                <li><strong>Otomobil (B):</strong> Renault Clio 1.0 TCe & Hyundai i20 (Otomatik / Manuel)</li>
+                <li><strong>Motosiklet (A1/A2):</strong> Honda CB250R & Yamaha MT-25 (ABS + İnterkom)</li>
+                <li><strong>Ağır Vasıta (C/CE/D):</strong> Mercedes-Benz Actros & Travego</li>
+              </ul>
+              <a href="iletisim.html" class="btn btn-primary">Araçları Şubede İnceleyin</a>
+            </div>
+          </div>
+
+          <div class="bento-side-top gsap-reveal">
+            <h3>Trafiğe Çıkmadan Önce Simülatör Eğitimi</h3>
+            <p>Gece sürüşü, yağmurlu hava ve kavşak geçişlerini 180° görüş açılı gerçekçi simülatörümüzde risksiz deneyimleyin.</p>
+            <div class="bento-metric-row">
+              <div><strong>2 Saat</strong><span>Zorunlu Simülatör</span></div>
+              <div><strong>%100</strong><span>Gerçekçi Pedal Hissi</span></div>
+            </div>
+          </div>
+
+          <div class="bento-side-bottom gsap-reveal">
+            <h3>Kadın & Erkek Usta Öğretici Seçeneği</h3>
+            <p>Sabah 08:00'den akşam 20:00'ye kadar hafta sonu dahil size en uygun saatte birebir direksiyon dersi planlayın.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-Sınav Mini Demo -->
+    <section class="section section-dark" id="esinav">
+      <div class="container quiz-layout">
+        <div class="quiz-intro gsap-reveal">
+          <h2>MEB E-Sınav Örnek Soruları</h2>
+          <p>Öğrencilerimizin yararlandığı dijital soru bankasını hemen test edin. Gerçek e-sınav müfredatından seçilmiş 3 soruyu yanıtlayın.</p>
+
+          <div class="signs-strip" aria-label="Örnek Trafik İşaretleri">
+            <div class="sign-item" title="Dur">
+              <svg width="40" height="40" viewBox="0 0 40 40">
+                <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+                <text x="20" y="23" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800">DUR</text>
+              </svg>
+            </div>
+            <div class="sign-item" title="Azami Hız Sınırı 50">
+              <svg width="40" height="40" viewBox="0 0 40 40">
+                <circle cx="20" cy="20" r="17" fill="#ffffff" stroke="#dc2626" stroke-width="4"/>
+                <text x="20" y="24" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="800">50</text>
+              </svg>
+            </div>
+            <div class="sign-item" title="Dikkat / Tehlike">
+              <svg width="40" height="40" viewBox="0 0 40 40">
+                <polygon points="20,4 37,35 3,35" fill="#ffffff" stroke="#dc2626" stroke-width="3.5" stroke-linejoin="round"/>
+                <text x="20" y="30" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="800">!</text>
+              </svg>
+            </div>
+            <div class="sign-item" title="Yol Ver">
+              <svg width="40" height="40" viewBox="0 0 40 40">
+                <polygon points="3,6 37,6 20,36" fill="#ffffff" stroke="#dc2626" stroke-width="3.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+          <div id="quizBody">
+            <div class="quiz-header-line">
+              <span class="quiz-category" id="quizCategory">Trafik ve Çevre Bilgisi</span>
+              <span class="quiz-counter" id="quizCounter">1 / 3</span>
+            </div>
+            <h3 class="quiz-question" id="quizQuestion">Soru yükleniyor...</h3>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-feedback hidden" id="quizFeedback"></div>
+            <div class="quiz-footer">
+              <button class="btn btn-primary hidden" id="nextQuestionBtn">Sonraki Soru</button>
+            </div>
+          </div>
+          <div class="quiz-result hidden" id="quizResult">
+            <h3 id="resultTitle">Test Tamamlandı</h3>
+            <p id="resultSummary"></p>
+            <div class="result-actions">
+              <button class="btn btn-outline-light" id="restartQuizBtn">Testi Tekrarla</button>
+              <a href="iletisim.html" class="btn btn-primary">Tüm Soru Bankasına Eriş</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <h2>Mezunlarımızın Görüşleri</h2>
+          <p>Kursumuzdan ehliyetini alan öğrencilerimizin direksiyon ve sınav süreci deneyimleri.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p>"Trafik korkum vardı ama eğitmenimin sabrı sayesinde L park ve paralel parkı ilk derste kavrayıp tek seferde ehliyetimi aldım."</p>
+            <div class="author">
+              <div class="avatar">EK</div>
+              <div>
+                <strong>Elif Kaya</strong>
+                <span>B Otomatik Sınıfı</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>"A2 motosiklet ehliyetimi buradan aldım. Pistte slalom ve 8 çizme çalışırken kask içi interkom çok büyük kolaylık sağladı."</p>
+            <div class="author">
+              <div class="avatar">MD</div>
+              <div>
+                <strong>Mert Demir</strong>
+                <span>A2 Motosiklet Sınıfı</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>"Online soru bankası e-sınav formatıyla birebir aynıydı. Yazılı sınavı 94 puanla, direksiyon sınavını da ilk denemede geçtim."</p>
+            <div class="author">
+              <div class="avatar">ZŞ</div>
+              <div>
+                <strong>Zeynep Şahin</strong>
+                <span>B Manuel Sınıfı</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="sss">
+      <div class="container faq-container">
+        <div class="section-header gsap-reveal">
+          <h2>Sıkça Sorulan Sorular</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Kayıt için hangi belgeler gereklidir?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>T.C. kimlik belgesi, 2 adet biyometrik fotoğraf, "Sürücü Olur" ibareli sağlık raporu, öğrenim belgesi ve adli sicil kaydı yeterlidir. e-Devlet çıktılarında danışmanlarımız yardımcı olur.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Otomatik vites ehliyeti ile manuel araç kullanılabilir mi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Hayır. Otomatik vites (78 kodu) ehliyet sahipleri yalnızca otomatik vitesli araçları kullanabilir. Manuel vites ehliyeti alan sürücüler ise hem manuel hem otomatik araçları kullanabilir.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Ehliyet alma süreci ortalama ne kadar sürer?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Kayıt dönemine ve MEB sınav takvimine bağlı olarak teorik eğitim, e-sınav ve direksiyon uygulama sınavı dahil tüm süreç ortalama 1,5 ila 2 ay içerisinde tamamlanır.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Direksiyon ders saatlerini kendim belirleyebilir miyim?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Evet. İş veya okul programınıza göre hafta içi akşam veya hafta sonu saatlerinden uygun olan zaman dilimlerini planlama birimimizle birlikte belirleyebilirsiniz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>Yeni Dönem Kayıtları İçin Yerinizi Ayırtın</h2>
+          <p>Ücret bilgisi, taksit seçenekleri ve evrak listesi için iletişim sayfamızdan ön kayıt formunu doldurabilirsiniz.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="iletisim.html" class="btn btn-primary btn-lg">İletişim & Ön Kayıt Sayfasına Git</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand brand-light">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="12" r="9.5"/>
+              <circle cx="12" cy="12" r="2.2"/>
+              <path d="M12 2.5v7.3M3.2 15l6.8-2.3M20.8 15L14 12.7"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">ANADOLU</span>
+            <span class="brand-sub">SÜRÜCÜ KURSU</span>
+          </div>
+        </div>
+        <p class="footer-desc">T.C. Milli Eğitim Bakanlığı onaylı özel motorlu taşıt sürücüleri kursu. Kurum Kodu: 3409182.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#siniflar">Ehliyet Sınıfları</a>
+        <a href="#parkur">Sınav Parkuru</a>
+        <a href="#hesaplayici">Süreç Planlayıcı</a>
+        <a href="iletisim.html">İletişim & Ön Kayıt</a>
+      </div>
+      <div class="footer-copy">
+        © 2026 Anadolu Sürücü Kursu. Tüm hakları saklıdır.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/902125550199?text=Merhaba%2C%20ehliyet%20kayd%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="WhatsApp ile İletişime Geç">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33a10 10 0 0 0 4.94 1.31h.01c5.52 0 10.02-4.5 10.02-10.03C22.06 6.5 17.56 2 12.03 2zm5.84 14.23c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.32-.13.62.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
+    </svg>
+    <span>WhatsApp Bilgi</span>
+  </a>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
